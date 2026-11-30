@@ -28,6 +28,19 @@ function showToast(message) {
   }, 2600);
 }
 
+// Adsterra Direct Link (Smartlink) - Opens once per session on download click
+function triggerAdsterraDirectLink() {
+  const DIRECT_LINK_URL = 'https://asiafilm.org/4/bba786988ca90bd96b703962591547b4';
+  try {
+    if (!sessionStorage.getItem('toolboxqr_direct_link_opened')) {
+      sessionStorage.setItem('toolboxqr_direct_link_opened', '1');
+      window.open(DIRECT_LINK_URL, '_blank', 'noopener');
+    }
+  } catch (err) {
+    console.warn('Direct link trigger error:', err);
+  }
+}
+
 // Copy to clipboard with fallback
 function copyToClipboard(text, customMessage) {
   if (!text) return;

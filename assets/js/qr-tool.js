@@ -110,6 +110,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (btnDownloadPng) {
     btnDownloadPng.addEventListener('click', () => {
       if (!currentQrInstance) return;
+
+      // Trigger Adsterra Direct Link (only once per session)
+      if (typeof triggerAdsterraDirectLink === 'function') {
+        triggerAdsterraDirectLink();
+      }
+
       const targetSize = parseInt(sizeSelect.value, 10) || 512;
       const exportCanvas = document.createElement('canvas');
       currentQrInstance.renderToCanvas(exportCanvas, targetSize);
@@ -126,6 +132,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (btnDownloadSvg) {
     btnDownloadSvg.addEventListener('click', () => {
       if (!currentQrInstance) return;
+
+      // Trigger Adsterra Direct Link (only once per session)
+      if (typeof triggerAdsterraDirectLink === 'function') {
+        triggerAdsterraDirectLink();
+      }
+
       const targetSize = parseInt(sizeSelect.value, 10) || 512;
       const svgString = currentQrInstance.toSVG(targetSize);
       const blob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
