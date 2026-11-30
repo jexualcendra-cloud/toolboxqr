@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
     switch (currentTab) {
       case 'url': {
         let url = inputUrl.value.trim();
-        if (!url) return 'https://pages.dev';
+        if (!url) return 'https://toolboxqr-1v8.pages.dev';
         if (!url.startsWith('http://') && !url.startsWith('https://')) {
           url = 'https://' + url;
         }
@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return inputText.value.trim() || 'ToolboxQR Free Tools';
       }
       default:
-        return 'https://pages.dev';
+        return 'https://toolboxqr-1v8.pages.dev';
     }
   }
 

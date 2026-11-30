@@ -1,8 +1,8 @@
 # Robots.txt for ToolboxQR
-# Domain: https://pages.dev
+# Domain: https://toolboxqr-1v8.pages.dev
 # Date: 2026-11-30
 
 User-agent: *
 Allow: /
 
-Sitemap: https://pages.dev/sitemap.xml
+Sitemap: https://toolboxqr-1v8.pages.dev/sitemap.xml
