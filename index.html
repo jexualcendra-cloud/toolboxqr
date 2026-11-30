@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Códigos QR Gratis en PNG y SVG | ToolboxQR</title>
+  <meta name="description" content="Crea códigos QR personalizados gratis y sin registro para enlaces web, WhatsApp, redes Wi-Fi y texto. Descarga en alta resolución PNG y formato vectorial SVG.">
+  <link rel="canonical" href="https://pages.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="application-name" content="ToolboxQR">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pages.dev/">
+  <meta property="og:title" content="Generador de Códigos QR Gratis en PNG y SVG | ToolboxQR">
+  <meta property="og:description" content="Genera códigos QR personalizados para páginas web, WhatsApp directo, contraseñas de Wi-Fi y texto con descarga vectorial inmediata.">
+  <meta property="og:site_name" content="ToolboxQR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Códigos QR Gratis en PNG y SVG | ToolboxQR">
+  <meta name="twitter:description" content="Genera códigos QR personalizados para páginas web, WhatsApp directo, contraseñas de Wi-Fi y texto. 100% gratis y privado.">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Google Brand Identity Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ToolboxQR",
+    "alternateName": "ToolboxQR Free Online Tools",
+    "url": "https://pages.dev"
+  }
+  </script>
+
+  <!-- Schema.org WebApplication & FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Generador de Códigos QR ToolboxQR",
+        "url": "https://pages.dev/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Herramienta online gratuita para crear códigos QR personalizados para enlaces, WhatsApp, Wi-Fi y texto con exportación en PNG y SVG."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Los códigos QR generados caducan o tienen límite de lecturas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Son códigos QR estáticos estándar. Codifican directamente la información dentro del patrón gráfico, por lo que nunca expiran ni tienen límites de escaneos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es seguro generar un código QR de Wi-Fi aquí?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Totalmente. El código QR se dibuja de forma 100% local en tu navegador utilizando JavaScript. Tu contraseña de red nunca se envía a ningún servidor externo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué formato es mejor: PNG o SVG?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PNG es ideal para sitios web, pantallas y redes sociales. SVG es un formato vectorial infinitamente escalable sin pérdida de nitidez, perfecto para impresión profesional, folletos y carteles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el código QR para WhatsApp directo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Crea un enlace estandarizado con la API oficial de WhatsApp. Al escanearlo, el usuario abrirá automáticamente una conversación en su teléfono con el número y mensaje definido."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+          </svg>
+        </div>
+        <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        <span class="brand-badge">Free</span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav aria-label="Navegación Principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active" data-i18n="nav_qr">Generador QR</a></li>
+          <li><a href="contador-palabras.html" class="nav-link" data-i18n="nav_word_counter">Contador Palabras</a></li>
+          <li><a href="generador-contrasenas.html" class="nav-link" data-i18n="nav_password">Generador Contraseñas</a></li>
+          <li><a href="conversor-texto.html" class="nav-link" data-i18n="nav_converter">Conversor Texto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Switcher & Mobile Toggle -->
+      <div class="header-actions">
+        <div class="lang-switcher" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Layout -->
+  <main class="page-wrapper">
+    <div class="content-grid with-sidebar">
+      
+      <!-- Left Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_LEFT_160x600 -->
+      </aside>
+
+      <!-- Center Main Tool Content -->
+      <section class="main-column">
+        
+        <!-- Hero Intro -->
+        <div class="hero-intro">
+          <span class="hero-pill" data-i18n="qr_badge">Herramienta 100% Gratuita & Privada</span>
+          <h1 class="hero-title" data-i18n="qr_hero_title">Generador de Códigos QR Gratis</h1>
+          <p class="hero-subtitle" data-i18n="qr_hero_subtitle">Crea y descarga códigos QR personalizados al instante para enlaces web, WhatsApp, redes Wi-Fi y texto. Alta resolución en PNG y SVG.</p>
+        </div>
+
+        <!-- Tool Card -->
+        <div class="tool-card">
+          <div class="tool-card-header">
+            <div class="tab-nav" role="tablist">
+              <button type="button" class="tab-btn active" data-tab="url" role="tab" aria-selected="true" data-i18n="qr_tab_url">Enlace Web</button>
+              <button type="button" class="tab-btn" data-tab="whatsapp" role="tab" aria-selected="false" data-i18n="qr_tab_whatsapp">WhatsApp</button>
+              <button type="button" class="tab-btn" data-tab="wifi" role="tab" aria-selected="false" data-i18n="qr_tab_wifi">Red Wi-Fi</button>
+              <button type="button" class="tab-btn" data-tab="text" role="tab" aria-selected="false" data-i18n="qr_tab_text">Texto Plano</button>
+            </div>
+          </div>
+
+          <div class="tool-card-body">
+            
+            <!-- Tab Panes -->
+            <div id="tab-url" class="tab-pane active" role="tabpanel">
+              <div class="form-group">
+                <label for="qr-input-url" class="form-label" data-i18n="qr_label_url">URL del sitio web:</label>
+                <input type="url" id="qr-input-url" class="form-input" placeholder="https://tusitio.com/promocion" data-i18n-placeholder="qr_placeholder_url" value="https://pages.dev">
+                <p class="form-hint">Introduce la dirección completa incluyendo https://</p>
+              </div>
+            </div>
+
+            <div id="tab-whatsapp" class="tab-pane" role="tabpanel">
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="qr-input-wa-phone" class="form-label" data-i18n="qr_label_wa_phone">Número de teléfono (con código de país):</label>
+                  <input type="tel" id="qr-input-wa-phone" class="form-input" placeholder="5215512345678" data-i18n-placeholder="qr_placeholder_wa_phone">
+                  <p class="form-hint">Ejemplo: 34 para España, 52 para México, 57 para Colombia...</p>
+                </div>
+                <div class="form-group">
+                  <label for="qr-input-wa-msg" class="form-label" data-i18n="qr_label_wa_msg">Mensaje predeterminado (opcional):</label>
+                  <input type="text" id="qr-input-wa-msg" class="form-input" placeholder="Hola, solicito información sobre sus servicios..." data-i18n-placeholder="qr_placeholder_wa_msg">
+                </div>
+              </div>
+            </div>
+
+            <div id="tab-wifi" class="tab-pane" role="tabpanel">
+              <div class="grid-3">
+                <div class="form-group">
+                  <label for="qr-input-wifi-ssid" class="form-label" data-i18n="qr_label_wifi_ssid">Nombre de la red (SSID):</label>
+                  <input type="text" id="qr-input-wifi-ssid" class="form-input" placeholder="MiRedWiFi_Casa" data-i18n-placeholder="qr_placeholder_wifi_ssid">
+                </div>
+                <div class="form-group">
+                  <label for="qr-input-wifi-type" class="form-label" data-i18n="qr_label_wifi_type">Tipo de seguridad:</label>
+                  <select id="qr-input-wifi-type" class="form-select">
+                    <option value="WPA">WPA / WPA2 / WPA3</option>
+                    <option value="WEP">WEP</option>
+                    <option value="nopass">Sin Contraseña (Abierta)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="qr-input-wifi-pass" class="form-label" data-i18n="qr_label_wifi_pass">Contraseña de la red:</label>
+                  <input type="text" id="qr-input-wifi-pass" class="form-input" placeholder="ContraseñaSegura123" data-i18n-placeholder="qr_placeholder_wifi_pass">
+                </div>
+              </div>
+              <label class="checkbox-label" style="margin-top: 0.5rem;">
+                <input type="checkbox" id="qr-input-wifi-hidden">
+                <span data-i18n="qr_label_wifi_hidden">Red Wi-Fi oculta</span>
+              </label>
+            </div>
+
+            <div id="tab-text" class="tab-pane" role="tabpanel">
+              <div class="form-group">
+                <label for="qr-input-text" class="form-label" data-i18n="qr_label_text">Introduce tu texto:</label>
+                <textarea id="qr-input-text" class="form-textarea" placeholder="Escribe aquí cualquier nota, datos de contacto o mensaje..." data-i18n-placeholder="qr_placeholder_text"></textarea>
+              </div>
+            </div>
+
+            <!-- Customization Controls -->
+            <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 1rem;" data-i18n="qr_customization_title">Personalización del Código QR</h3>
+              
+              <div class="grid-4">
+                <div class="form-group">
+                  <label class="form-label" data-i18n="qr_label_color_dark">Color Frontal:</label>
+                  <div class="color-picker-group">
+                    <input type="color" id="qr-color-dark" class="color-input" value="#000000">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" data-i18n="qr_label_color_light">Color Fondo:</label>
+                  <div class="color-picker-group">
+                    <input type="color" id="qr-color-light" class="color-input" value="#ffffff">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="qr-size" class="form-label" data-i18n="qr_label_size">Tamaño exportación:</label>
+                  <select id="qr-size" class="form-select">
+                    <option value="300">300 x 300 px (Estándar)</option>
+                    <option value="512" selected>512 x 512 px (HD)</option>
+                    <option value="1024">1024 x 1024 px (Ultra HD)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="qr-ecc" class="form-label" data-i18n="qr_label_ecc">Corrección de error:</label>
+                  <select id="qr-ecc" class="form-select">
+                    <option value="L" data-i18n="qr_ecc_l">Bajo (7%)</option>
+                    <option value="M" selected data-i18n="qr_ecc_m">Medio (15% - Recomendado)</option>
+                    <option value="Q" data-i18n="qr_ecc_q">Alto (25%)</option>
+                    <option value="H" data-i18n="qr_ecc_h">Máximo (30%)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- QR Preview and Download Section -->
+            <div class="qr-preview-container">
+              <div class="qr-canvas-wrapper">
+                <canvas id="qr-canvas" width="280" height="280"></canvas>
+              </div>
+              <div class="qr-actions">
+                <button type="button" id="btn-download-png" class="btn btn-primary" style="flex: 1;" data-i18n="btn_download_png">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  Descargar PNG
+                </button>
+                <button type="button" id="btn-download-svg" class="btn btn-secondary" style="flex: 1;" data-i18n="btn_download_svg">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                    <polyline points="2 17 12 22 22 17"/>
+                    <polyline points="2 12 12 17 22 12"/>
+                  </svg>
+                  Descargar SVG
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Center Bottom Ad Slot -->
+        <!-- AD_SLOT_BOTTOM_300x250 -->
+
+        <!-- SEO Article & Guide -->
+        <article class="seo-article">
+          <h2>¿Qué es un Código QR y cómo aprovecharlo al máximo?</h2>
+          <p>Un <strong>código QR (Quick Response Code)</strong> es una matriz bidimensional de puntos desarrollada para almacenar datos accesibles a gran velocidad mediante la cámara de cualquier teléfono móvil inteligente o lector óptico.</p>
+          
+          <h3>Ventajas de usar el Generador de Códigos QR de ToolboxQR</h3>
+          <ul>
+            <li><strong>100% Privado y Local:</strong> A diferencia de otros sitios que recopilan tus datos o redirigen a través de enlaces intermedios, todos los códigos de ToolboxQR se generan estrictamente en tu navegador.</li>
+            <li><strong>Sin Fecha de Caducidad:</strong> Los códigos generados son estáticos. No dependen de servidores externos ni dejarán de funcionar con el tiempo.</li>
+            <li><strong>Descarga en Formato Vectorial SVG:</strong> Obtén el archivo vectorial listo para diseñadores gráficos, serigrafía e imprentas profesionales con nitidez perfecta a cualquier escala.</li>
+            <li><strong>Conexión Wi-Fi Instantánea:</strong> Comparte la contraseña de tu red Wi-Fi sin tener que dictarla ni exponerla en papel.</li>
+          </ul>
+
+          <h3>Consejos para que tu Código QR se escanee fácilmente</h3>
+          <p>Para asegurar una lectura inmediata en cualquier dispositivo móvil:</p>
+          <ol>
+            <li>Mantén un <strong>contraste alto</strong> entre el color del código y el fondo (el clásico negro sobre blanco o tonos oscuros sobre claros funciona mejor).</li>
+            <li>Si imprimes en volantes o tarjetas de visita, usa un tamaño mínimo sugerido de 2 x 2 cm.</li>
+            <li>Utiliza el nivel de corrección de error adecuado si planeas imprimir en superficies rugosas o agregar logotipos.</li>
+          </ol>
+
+          <!-- FAQ Accordion -->
+          <div class="faq-section">
+            <h3 class="faq-title">Preguntas Frecuentes sobre Códigos QR</h3>
+            
+            <details class="faq-item">
+              <summary class="faq-question">¿Los códigos QR generados caducan o tienen límite de lecturas?</summary>
+              <div class="faq-answer">
+                <p>No. Son códigos QR estáticos estándar. Codifican directamente la información dentro del patrón gráfico, por lo que nunca expiran ni tienen límites de escaneos.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Es seguro generar un código QR de Wi-Fi aquí?</summary>
+              <div class="faq-answer">
+                <p>Totalmente. El código QR se dibuja de forma 100% local en tu navegador utilizando JavaScript. Tu contraseña de red nunca se envía a ningún servidor externo.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Qué formato es mejor: PNG o SVG?</summary>
+              <div class="faq-answer">
+                <p>PNG es ideal para sitios web, pantallas y redes sociales. SVG es un formato vectorial infinitamente escalable sin pérdida de nitidez, perfecto para impresión profesional, folletos y carteles.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Cómo funciona el código QR para WhatsApp directo?</summary>
+              <div class="faq-answer">
+                <p>Crea un enlace estandarizado con la API oficial de WhatsApp. Al escanearlo, el usuario abrirá automáticamente una conversación en su teléfono con el número y mensaje definido sin necesidad de guardarte previamente en su libreta de contactos.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Right Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_RIGHT_160x600 -->
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        </a>
+        <p data-i18n="footer_desc">ToolboxQR es una suite de herramientas digitales gratuitas de alta velocidad que operan al 100% en tu navegador, garantizando máxima privacidad, rendimiento y seguridad.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_tools_title">Herramientas Gratuitas</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_qr">Generador de Códigos QR</a></li>
+          <li><a href="contador-palabras.html" data-i18n="nav_word_counter">Contador de Palabras</a></li>
+          <li><a href="generador-contrasenas.html" data-i18n="nav_password">Generador de Contraseñas</a></li>
+          <li><a href="conversor-texto.html" data-i18n="nav_converter">Conversor de Texto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_legal_title">Legal & Soporte</h4>
+        <ul class="footer-links">
+          <li><a href="about.html" data-i18n="nav_about">Acerca de nosotros</a></li>
+          <li><a href="privacy.html" data-i18n="nav_privacy">Política de Privacidad</a></li>
+          <li><a href="terms.html" data-i18n="nav_terms">Términos de Servicio</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolboxQR. <span data-i18n="footer_rights">Todos los derechos reservados.</span></span>
+      <span>Cloudflare Pages Ready &bull; Fast &bull; Secure</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/vendor/qrcode.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/qr-tool.js"></script>
+</body>
+</html>

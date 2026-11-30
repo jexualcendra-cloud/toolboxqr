@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contador de Palabras y Caracteres en Tiempo Real | ToolboxQR</title>
+  <meta name="description" content="Cuenta palabras, caracteres con y sin espacios, oraciones, párrafos, tiempo de lectura y densidad de palabras clave en tiempo real. Gratis para estudiantes y SEO.">
+  <link rel="canonical" href="https://pages.dev/contador-palabras.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="application-name" content="ToolboxQR">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pages.dev/contador-palabras.html">
+  <meta property="og:title" content="Contador de Palabras y Caracteres en Tiempo Real | ToolboxQR">
+  <meta property="og:description" content="Herramienta gratuita para contar palabras, caracteres, oraciones y analizar la densidad de palabras clave al instante.">
+  <meta property="og:site_name" content="ToolboxQR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contador de Palabras y Caracteres en Tiempo Real | ToolboxQR">
+  <meta name="twitter:description" content="Analiza tu texto en tiempo real: palabras, caracteres, tiempo de lectura y densidad SEO.">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Schema.org WebApplication & FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Contador de Palabras y Caracteres ToolboxQR",
+        "url": "https://pages.dev/contador-palabras.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Contador de palabras, caracteres, oraciones, párrafos, tiempo de lectura y densidad de palabras clave en tiempo real."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia entre caracteres con y sin espacios?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los caracteres totales incluyen letras, números, símbolos y espacios en blanco. Los caracteres sin espacios cuentan exclusivamente las letras y signos, lo cual es muy solicitado en traducciones y editoriales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se calcula el tiempo estimado de lectura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Se basa en una velocidad promedio estándar de 200 palabras por minuto (ppm) para lectura silenciosa de adultos y 130 palabras por minuto para lectura en voz alta o presentaciones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué es importante la densidad de palabras clave para el SEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ayuda a evitar la sobreoptimización (keyword stuffing) y a verificar que los términos relevantes tengan una presencia equilibrada (habitualmente entre 1% y 2.5% del total del artículo)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Mis textos se guardan o envían a internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Todo el análisis se realiza de forma local en tu navegador con JavaScript. Tu privacidad está 100% protegida."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+          </svg>
+        </div>
+        <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        <span class="brand-badge">Free</span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav aria-label="Navegación Principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_qr">Generador QR</a></li>
+          <li><a href="contador-palabras.html" class="nav-link active" data-i18n="nav_word_counter">Contador Palabras</a></li>
+          <li><a href="generador-contrasenas.html" class="nav-link" data-i18n="nav_password">Generador Contraseñas</a></li>
+          <li><a href="conversor-texto.html" class="nav-link" data-i18n="nav_converter">Conversor Texto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Switcher & Mobile Toggle -->
+      <div class="header-actions">
+        <div class="lang-switcher" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Layout -->
+  <main class="page-wrapper">
+    <div class="content-grid with-sidebar">
+      
+      <!-- Left Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_LEFT_160x600 -->
+      </aside>
+
+      <!-- Center Main Tool Content -->
+      <section class="main-column">
+        
+        <!-- Hero Intro -->
+        <div class="hero-intro">
+          <span class="hero-pill" data-i18n="wc_badge">Análisis de Texto en Tiempo Real</span>
+          <h1 class="hero-title" data-i18n="wc_hero_title">Contador de Palabras y Caracteres</h1>
+          <p class="hero-subtitle" data-i18n="wc_hero_subtitle">Cuenta al instante palabras, caracteres con y sin espacios, oraciones, párrafos, tiempo estimado de lectura y densidad de palabras clave.</p>
+        </div>
+
+        <!-- Tool Card -->
+        <div class="tool-card">
+          <div class="tool-card-body">
+            
+            <!-- Real-time Stats Grid -->
+            <div class="stats-grid">
+              <div class="stat-box">
+                <div class="stat-number" id="wc-count-words">0</div>
+                <div class="stat-label" data-i18n="wc_stat_words">Palabras</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" id="wc-count-chars">0</div>
+                <div class="stat-label" data-i18n="wc_stat_chars">Caracteres</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" id="wc-count-chars-no-spaces">0</div>
+                <div class="stat-label" data-i18n="wc_stat_chars_no_spaces">Sin Espacios</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" id="wc-count-sentences">0</div>
+                <div class="stat-label" data-i18n="wc_stat_sentences">Oraciones</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" id="wc-count-paragraphs">0</div>
+                <div class="stat-label" data-i18n="wc_stat_paragraphs">Párrafos</div>
+              </div>
+            </div>
+
+            <!-- Reading and Speaking Indicators -->
+            <div class="reading-stats">
+              <div class="reading-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+                <span data-i18n="wc_reading_time">Tiempo de lectura estimado:</span>
+                <strong id="wc-reading-time">0 s</strong>
+              </div>
+              <div class="reading-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
+                <span data-i18n="wc_speaking_time">Tiempo estimado al hablar:</span>
+                <strong id="wc-speaking-time">0 s</strong>
+              </div>
+            </div>
+
+            <!-- Text Area Input -->
+            <div class="form-group">
+              <textarea id="wc-textarea" class="form-textarea" style="min-height: 220px; font-size: 1rem;" placeholder="Escribe o pega tu texto aquí para iniciar el análisis en tiempo real..." data-i18n-placeholder="wc_placeholder_input" autofocus></textarea>
+            </div>
+
+            <!-- Action Buttons -->
+            <div style="display: flex; gap: 0.75rem; justify-content: flex-end; flex-wrap: wrap;">
+              <button type="button" id="wc-btn-copy" class="btn btn-secondary" data-i18n="btn_copy">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copiar
+              </button>
+              <button type="button" id="wc-btn-clear" class="btn btn-danger" data-i18n="btn_clear">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="3 6 5 6 21 6"/>
+                  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                </svg>
+                Limpiar
+              </button>
+            </div>
+
+            <!-- Keyword Density Section -->
+            <div style="margin-top: 2rem;">
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--dark); margin-bottom: 0.75rem;" data-i18n="wc_density_title">Densidad de Palabras Clave</h3>
+              <div class="density-table-wrapper">
+                <table class="density-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="wc_density_word">Palabra</th>
+                      <th data-i18n="wc_density_count">Repeticiones</th>
+                      <th data-i18n="wc_density_percent">Porcentaje</th>
+                    </tr>
+                  </thead>
+                  <tbody id="wc-density-body">
+                    <tr>
+                      <td colspan="3" style="text-align: center; color: var(--text-muted); padding: 1.5rem;" data-i18n="wc_no_data">Escribe contenido para ver el análisis de densidad.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Center Bottom Ad Slot -->
+        <!-- AD_SLOT_BOTTOM_300x250 -->
+
+        <!-- SEO Article & Guide -->
+        <article class="seo-article">
+          <h2>¿Por qué utilizar un Contador de Palabras y Caracteres online?</h2>
+          <p>Ya seas redactor de contenido, estudiante preparando ensayos académicos, o community manager redactando publicaciones para redes sociales, controlar con precisión la extensión de tu texto es indispensable.</p>
+          
+          <h3>Límites habituales de caracteres en redes sociales y plataformas:</h3>
+          <ul>
+            <li><strong>X (Twitter):</strong> 280 caracteres para cuentas estándar.</li>
+            <li><strong>Metadescripciones de Google (SEO):</strong> Entre 150 y 160 caracteres para una visualización óptima en los resultados de búsqueda.</li>
+            <li><strong>Títulos SEO (Tag Title):</strong> Máximo recomendado de 55 a 60 caracteres.</li>
+            <li><strong>LinkedIn:</strong> Hasta 3,000 caracteres por publicación, pero las primeras 210 son las que captan la atención antes del botón "ver más".</li>
+            <li><strong>Instagram:</strong> Límite de 2,200 caracteres por pie de foto con hasta 30 hashtags.</li>
+          </ul>
+
+          <h3>Estimación de Tiempo de Lectura y Exposición</h3>
+          <p>El ser humano adulto lee de forma silenciosa un promedio de <strong>200 a 250 palabras por minuto</strong>. Al preparar presentaciones o conferencias orales, la velocidad desciende a <strong>120 - 150 palabras por minuto</strong> para garantizar una dicción clara y comprensible.</p>
+
+          <!-- FAQ Accordion -->
+          <div class="faq-section">
+            <h3 class="faq-title">Preguntas Frecuentes sobre Conteo de Texto</h3>
+            
+            <details class="faq-item">
+              <summary class="faq-question">¿Cuál es la diferencia entre caracteres con y sin espacios?</summary>
+              <div class="faq-answer">
+                <p>Los caracteres totales incluyen letras, números, símbolos y espacios en blanco. Los caracteres sin espacios cuentan exclusivamente las letras y signos, lo cual es muy solicitado en traducciones y editoriales.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Cómo se calcula el tiempo estimado de lectura?</summary>
+              <div class="faq-answer">
+                <p>Se basa en una velocidad promedio estándar de 200 palabras por minuto (ppm) para lectura silenciosa de adultos y 130 palabras por minuto para lectura en voz alta o presentaciones.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Por qué es importante la densidad de palabras clave para el SEO?</summary>
+              <div class="faq-answer">
+                <p>Ayuda a evitar la sobreoptimización (keyword stuffing) y a verificar que los términos relevantes tengan una presencia equilibrada (habitualmente entre 1% y 2.5% del total del artículo).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Mis textos se guardan o envían a internet?</summary>
+              <div class="faq-answer">
+                <p>No. Todo el análisis se realiza de forma local en tu navegador con JavaScript. Tu privacidad está 100% protegida.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Right Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_RIGHT_160x600 -->
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        </a>
+        <p data-i18n="footer_desc">ToolboxQR es una suite de herramientas digitales gratuitas de alta velocidad que operan al 100% en tu navegador, garantizando máxima privacidad, rendimiento y seguridad.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_tools_title">Herramientas Gratuitas</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_qr">Generador de Códigos QR</a></li>
+          <li><a href="contador-palabras.html" data-i18n="nav_word_counter">Contador de Palabras</a></li>
+          <li><a href="generador-contrasenas.html" data-i18n="nav_password">Generador de Contraseñas</a></li>
+          <li><a href="conversor-texto.html" data-i18n="nav_converter">Conversor de Texto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_legal_title">Legal & Soporte</h4>
+        <ul class="footer-links">
+          <li><a href="about.html" data-i18n="nav_about">Acerca de nosotros</a></li>
+          <li><a href="privacy.html" data-i18n="nav_privacy">Política de Privacidad</a></li>
+          <li><a href="terms.html" data-i18n="nav_terms">Términos de Servicio</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolboxQR. <span data-i18n="footer_rights">Todos los derechos reservados.</span></span>
+      <span>Cloudflare Pages Ready &bull; Fast &bull; Secure</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/word-counter.js"></script>
+</body>
+</html>

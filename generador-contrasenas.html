@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Contraseñas Seguras y Aleatorias | ToolboxQR</title>
+  <meta name="description" content="Genera contraseñas seguras, robustas y aleatorias de 8 a 64 caracteres. Medidor visual de seguridad, símbolos, números y copiado en 1 clic. 100% privado en tu navegador.">
+  <link rel="canonical" href="https://pages.dev/generador-contrasenas.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="application-name" content="ToolboxQR">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pages.dev/generador-contrasenas.html">
+  <meta property="og:title" content="Generador de Contraseñas Seguras y Aleatorias | ToolboxQR">
+  <meta property="og:description" content="Crea contraseñas criptográficamente seguras con medidor de fuerza en tiempo real y copiado rápido.">
+  <meta property="og:site_name" content="ToolboxQR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Contraseñas Seguras y Aleatorias | ToolboxQR">
+  <meta name="twitter:description" content="Generador de contraseñas de alta seguridad en tu navegador. Criptografía local sin servidores.">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Schema.org WebApplication & FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Generador de Contraseñas Seguras ToolboxQR",
+        "url": "https://pages.dev/generador-contrasenas.html",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Generador criptográfico de contraseñas de 8 a 64 caracteres con medidor de entropía y opciones avanzadas."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Es seguro usar un generador de contraseñas online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, porque ToolboxQR genera las contraseñas utilizando la API nativa window.crypto de tu propio navegador. Ninguna contraseña se envía ni almacena en servidores externos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué longitud de contraseña se recomienda actualmente?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Se recomienda un mínimo de 16 caracteres combinando mayúsculas, minúsculas, números y símbolos para proteger cuentas clave como correo electrónico, banca y administradores de contraseñas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué son los caracteres ambiguos o similares?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Son caracteres visualmente confusos según la fuente tipográfica, tales como 'i' mayúscula, 'L' minúscula, el número '1', o la letra 'O' y el número '0'. Nuestra herramienta permite omitirlos para facilitar su lectura."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es la entropía de una contraseña?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La entropía mide la cantidad de incertidumbre o aleatoriedad en bits. Cuanto mayor sea la entropía (más de 80 bits), exponencialmente más difícil e inviable resulta descifrarla mediante ataques de fuerza bruta."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+          </svg>
+        </div>
+        <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        <span class="brand-badge">Free</span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav aria-label="Navegación Principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_qr">Generador QR</a></li>
+          <li><a href="contador-palabras.html" class="nav-link" data-i18n="nav_word_counter">Contador Palabras</a></li>
+          <li><a href="generador-contrasenas.html" class="nav-link active" data-i18n="nav_password">Generador Contraseñas</a></li>
+          <li><a href="conversor-texto.html" class="nav-link" data-i18n="nav_converter">Conversor Texto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Switcher & Mobile Toggle -->
+      <div class="header-actions">
+        <div class="lang-switcher" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Layout -->
+  <main class="page-wrapper">
+    <div class="content-grid with-sidebar">
+      
+      <!-- Left Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_LEFT_160x600 -->
+      </aside>
+
+      <!-- Center Main Tool Content -->
+      <section class="main-column">
+        
+        <!-- Hero Intro -->
+        <div class="hero-intro">
+          <span class="hero-pill" data-i18n="pw_badge">Seguridad Criptográfica en tu Navegador</span>
+          <h1 class="hero-title" data-i18n="pw_hero_title">Generador de Contraseñas Seguras</h1>
+          <p class="hero-subtitle" data-i18n="pw_hero_subtitle">Crea claves ultra seguras e imposibles de descifrar usando el motor criptográfico local de tu navegador. Sin enviar datos a servidores.</p>
+        </div>
+
+        <!-- Tool Card -->
+        <div class="tool-card">
+          <div class="tool-card-body">
+            
+            <!-- Password Display Box -->
+            <div class="password-display-card">
+              <span id="pw-display" class="password-display-text">••••••••••••••••</span>
+              <div class="password-actions">
+                <button type="button" id="pw-btn-refresh" class="btn btn-secondary btn-sm" title="Generar otra" style="transition: transform 0.2s ease;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 4 23 10 17 10"/>
+                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                  </svg>
+                </button>
+                <button type="button" id="pw-btn-copy" class="btn btn-primary btn-sm" data-i18n="btn_copy">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  Copiar
+                </button>
+              </div>
+            </div>
+
+            <!-- Strength Meter -->
+            <div class="strength-meter-wrapper">
+              <div class="strength-bar-bg">
+                <div id="pw-strength-bar" class="strength-bar-fill"></div>
+              </div>
+              <div class="strength-label-text">
+                <span data-i18n="pw_strength_title">Nivel de seguridad:</span>
+                <strong id="pw-strength-text" style="color: var(--dark);" data-i18n="pw_strength_strong">Ultra Segura</strong>
+              </div>
+            </div>
+
+            <!-- Length Slider -->
+            <div class="form-group" style="margin-top: 1.75rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <label for="pw-length" class="form-label" style="margin-bottom: 0;" data-i18n="pw_length_label">Longitud de la contraseña:</label>
+                <span id="pw-length-val" class="slider-val-badge">16</span>
+              </div>
+              <div class="slider-container">
+                <input type="range" id="pw-length" class="range-slider" min="8" max="64" value="16">
+              </div>
+            </div>
+
+            <!-- Options Checkboxes -->
+            <div class="checkbox-group" style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color);">
+              <label class="checkbox-label">
+                <input type="checkbox" id="pw-chk-uppercase" checked>
+                <span data-i18n="pw_opt_uppercase">Incluir Mayúsculas (A-Z)</span>
+              </label>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="pw-chk-lowercase" checked>
+                <span data-i18n="pw_opt_lowercase">Incluir Minúsculas (a-z)</span>
+              </label>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="pw-chk-numbers" checked>
+                <span data-i18n="pw_opt_numbers">Incluir Números (0-9)</span>
+              </label>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="pw-chk-symbols" checked>
+                <span data-i18n="pw_opt_symbols">Incluir Símbolos especiales (!@#$%^&*)</span>
+              </label>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="pw-chk-exclude-similar">
+                <span data-i18n="pw_opt_exclude_similar">Evitar caracteres ambiguos (il1Lo0O)</span>
+              </label>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Center Bottom Ad Slot -->
+        <!-- AD_SLOT_BOTTOM_300x250 -->
+
+        <!-- SEO Article & Guide -->
+        <article class="seo-article">
+          <h2>¿Cómo crear una contraseña segura e indescifrable?</h2>
+          <p>La inmensa mayoría de los ataques informáticos exitosos ocurren debido a contraseñas débiles, predecibles o reutilizadas en múltiples sitios web. Los cibercriminales utilizan potentes supercomputadoras y bases de datos con miles de millones de contraseñas filtradas capaces de probar millones de combinaciones por segundo.</p>
+          
+          <h3>Reglas de oro para proteger tus cuentas:</h3>
+          <ul>
+            <li><strong>Nunca reutilices contraseñas:</strong> Si un servicio secundario sufre una brecha de seguridad, los atacantes probarán de inmediato esa misma clave en tu correo, banco y redes sociales.</li>
+            <li><strong>Utiliza al menos 16 caracteres:</strong> Cada carácter adicional multiplica de forma exponencial el número de combinaciones posibles. Una clave de 8 caracteres puede descifrarse en minutos; una de 16 caracteres requiere billones de años con la tecnología actual.</li>
+            <li><strong>Activa la autenticación en dos factores (2FA):</strong> Complementa siempre tus contraseñas con aplicaciones como Google Authenticator o llaves de seguridad físicas.</li>
+            <li><strong>Utiliza un gestor de contraseñas confiable:</strong> Guarda tus claves generadas en herramientas cifradas de extremo a extremo como Bitwarden, 1Password o KeePass.</li>
+          </ul>
+
+          <!-- FAQ Accordion -->
+          <div class="faq-section">
+            <h3 class="faq-title">Preguntas Frecuentes sobre Seguridad de Claves</h3>
+            
+            <details class="faq-item">
+              <summary class="faq-question">¿Es seguro usar un generador de contraseñas online?</summary>
+              <div class="faq-answer">
+                <p>Sí, porque ToolboxQR genera las contraseñas utilizando la API nativa window.crypto de tu propio navegador. Ninguna contraseña se envía ni almacena en servidores externos.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Qué longitud de contraseña se recomienda actualmente?</summary>
+              <div class="faq-answer">
+                <p>Se recomienda un mínimo de 16 caracteres combinando mayúsculas, minúsculas, números y símbolos para proteger cuentas clave como correo electrónico, banca y administradores de contraseñas.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Qué son los caracteres ambiguos o similares?</summary>
+              <div class="faq-answer">
+                <p>Son caracteres visualmente confusos según la fuente tipográfica, tales como 'i' mayúscula, 'L' minúscula, el número '1', o la letra 'O' y el número '0'. Nuestra herramienta permite omitirlos para facilitar su lectura si necesitas escribirla manualmente.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">¿Qué es la entropía de una contraseña?</summary>
+              <div class="faq-answer">
+                <p>La entropía mide la cantidad de incertidumbre o aleatoriedad en bits. Cuanto mayor sea la entropía (más de 80 bits), exponencialmente más difícil e inviable resulta descifrarla mediante ataques de fuerza bruta.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Right Ad Column -->
+      <aside class="ad-sidebar">
+        <!-- AD_SLOT_RIGHT_160x600 -->
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="ToolboxQR Home">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <span class="brand-text">Toolbox<span class="brand-highlight">QR</span></span>
+        </a>
+        <p data-i18n="footer_desc">ToolboxQR es una suite de herramientas digitales gratuitas de alta velocidad que operan al 100% en tu navegador, garantizando máxima privacidad, rendimiento y seguridad.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_tools_title">Herramientas Gratuitas</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_qr">Generador de Códigos QR</a></li>
+          <li><a href="contador-palabras.html" data-i18n="nav_word_counter">Contador de Palabras</a></li>
+          <li><a href="generador-contrasenas.html" data-i18n="nav_password">Generador de Contraseñas</a></li>
+          <li><a href="conversor-texto.html" data-i18n="nav_converter">Conversor de Texto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_legal_title">Legal & Soporte</h4>
+        <ul class="footer-links">
+          <li><a href="about.html" data-i18n="nav_about">Acerca de nosotros</a></li>
+          <li><a href="privacy.html" data-i18n="nav_privacy">Política de Privacidad</a></li>
+          <li><a href="terms.html" data-i18n="nav_terms">Términos de Servicio</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolboxQR. <span data-i18n="footer_rights">Todos los derechos reservados.</span></span>
+      <span>Cloudflare Pages Ready &bull; Fast &bull; Secure</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/password-generator.js"></script>
+</body>
+</html>

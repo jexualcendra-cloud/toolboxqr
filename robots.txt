@@ -1,0 +1,8 @@
+# Robots.txt for ToolboxQR
+# Domain: https://pages.dev
+# Date: 2026-11-30
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pages.dev/sitemap.xml
